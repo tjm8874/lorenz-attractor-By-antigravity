@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lorenz Attractor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <canvas id="canvas"></canvas>
+        <div class="formula-container">
+            <div class="formula">
+                <span>dx/dt = &sigma;(y - x)</span>
+                <span>dy/dt = x(&rho; - z) - y</span>
+                <span>dz/dt = xy - &beta;z</span>
+            </div>
+        </div>
+        <div class="controls">
+            <h1>Lorenz Attractor</h1>
+            <div class="control-group">
+                <label for="speed">Speed</label>
+                <input type="range" id="speed" min="1" max="100" value="20">
+                <span id="speed-value">20</span>
+            </div>
+            <div class="control-group">
+                <button id="reset">Reset</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
